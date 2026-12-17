@@ -5,7 +5,7 @@ I'm a Computer Science Engineering student interested in software development, p
 I'm currently strengthening my programming fundamentals, learning web development, and working on projects to improve my practical development skills.
 
 About Me:
-1.Computer Science Engineering Student
+1. Computer Science Engineering Student
 2. Practising Data Structures and Algorithms using Java
 3. Learning Python and Web Development
 4. Exploring Full-Stack Development
